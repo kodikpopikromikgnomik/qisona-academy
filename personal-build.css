@@ -30,3 +30,4 @@
 .pb-qa span{color:#4f5c50;line-height:1.35}
 @media(max-width:850px){.pb-app .pb-body,.pb-app.pb-editorial .pb-body{grid-template-columns:1fr}.pb-editorial .pb-new,.pb-editorial .pb-orders{grid-column:auto;grid-row:auto}}
 @media(max-width:530px){.compass-console:has(#compass-result:not(.hidden)) .compass-form{padding:10px}.pb-qa{flex-wrap:wrap;padding:10px}}
+

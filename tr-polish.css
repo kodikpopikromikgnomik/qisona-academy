@@ -1,0 +1,103 @@
+.model img{height:auto;aspect-ratio:1;object-fit:contain}
+#motion-canvas-zone{overflow-anchor:none;border-radius:20px;overflow:clip;box-shadow:0 18px 55px #15182212}
+#compass-q,#compass-result,.pb-orders{scroll-margin-top:16px}
+#compass-q{font:700 clamp(24px,2.4vw,36px)/1.13 QBody,Arial,sans-serif;letter-spacing:-.04em;text-wrap:pretty}
+#compass-options button{min-height:var(--answer-height,57px);transition:background .28s,color .3s,border-color .28s;transform:none;border-radius:11px}
+#compass-options button b{border-radius:8px;transition:background .28s,color .28s}
+#compass-options button[aria-pressed=true] b{color:var(--citron);background:#121314}
+#compass-options button[aria-pressed=true]{border-color:#9bd32b}
+#compass-options{gap:9px}
+#compass-next,#compass-back,#compass-restart{border-radius:10px;transition:background .25s,opacity .3s}
+#compass-next:not([disabled]){background:#121314;color:var(--citron)}
+#build-motion-quiz .unit{transition:background-color .45s,border-color .5s;transform:none}
+#build-motion-quiz .unit svg{transition:stroke .5s}
+#build-motion-quiz .unit b{font-variant-numeric:tabular-nums;min-width:4ch;text-align:right}
+#build-motion-quiz .explain{min-height:4.2em;line-height:1.35;display:flex;align-items:center;margin:5px 0}
+#build-motion-quiz .unit em{transition:transform .75s cubic-bezier(.22,.62,.22,1)}
+#build-motion-quiz .segments i{background:linear-gradient(90deg,var(--citron) 50%,#393d41 50%) 100% 0/200% 100%;transition:background-position .5s,box-shadow .45s}
+#build-motion-quiz .segments i.filled{background-position:0 0}
+#motion-canvas-zone:has(#compass-result:not(.hidden)){background:#101116;color:white;border:0}
+#motion-canvas-zone:has(#compass-result:not(.hidden)) .compass-form{background:radial-gradient(ellipse 75% 420px at 85% 0%,#292b37,transparent),#101116}
+#motion-canvas-zone:has(#compass-result:not(.hidden)) .compass-steps{display:none}
+#compass-result-title{font:700 clamp(30px,4vw,56px)/1.06 QBody,Arial;letter-spacing:-.05em;color:white}
+#compass-result-title:before{content:'✓   COMPASS    /    06 / 06';display:block;font:600 12px monospace;letter-spacing:.11em;color:var(--citron);margin:7px 0 16px}
+#compass-result #compass-explanation,#motion-canvas-zone:has(#compass-result:not(.hidden)) .compass-note{color:#c6c8d1;max-width:730px}
+#compass-result #compass-explanation{margin-bottom:24px!important}
+#personal-build{color:#141629}
+#personal-build .pb-app{border:1px solid #ffffff40;border-radius:19px;box-shadow:0 18px 48px #0005;background:#f4f5fb}
+#personal-build .pb-app-top{background:var(--deep);color:white;border-color:#ffffff30;padding:14px 22px}
+#personal-build .pb-app-top strong,#personal-build .pb-app-top .pb-small{color:white}
+#personal-build .pb-app-top strong span{color:var(--pop)}
+#personal-build .pb-app-top .pb-mode{color:white;background:#ffffff20;border:0;border-radius:6px;padding:4px 8px}
+#personal-build .pb-app-top button{background:#ffffff12;border:1px solid #ffffff50;color:white;border-radius:8px;padding:7px 12px}
+#personal-build .pb-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(20px,3vw,42px);border:0;background:linear-gradient(115deg,var(--deep) 2%,var(--tone) 65%,var(--pop));color:white}
+#personal-build .pb-hero:after{content:'';position:absolute;inset:-60% -3% -60% 54%;z-index:-1;background:repeating-radial-gradient(ellipse at center,transparent 0 10px,#fff3 11px,transparent 12px 19px);transform:rotate(-25deg) skewX(-17deg);mask-image:linear-gradient(100deg,transparent 7%,black 80%)}
+#personal-build .pb-hero small,#personal-build .pb-hero p{color:#ffffffe6}
+#personal-build .pb-hero h5{font:700 clamp(25px,3vw,43px)/1.08 QBody,Arial;max-width:22em;letter-spacing:-.045em;color:white;margin:10px 0}
+#personal-build .pb-hero-mark i{background:white;border-radius:5px}
+.demo-guide{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px;background:#d6ff72;color:#162602}
+.demo-guide strong{display:block;max-width:46em;font-size:16px;line-height:1.3}
+.demo-guide small{display:block;letter-spacing:.09em;font:600 11px monospace;margin-bottom:6px}
+#personal-build .demo-guide button{flex:none;padding:11px 18px;border:0;border-radius:9px;background:#121510;color:#fff;font-weight:bold}
+#personal-build .pb-kpis{padding:14px 14px 0;gap:10px;border:none}
+#personal-build .pb-kpis>div{background:var(--pb-soft);color:var(--deep);border:none;border-radius:12px}
+#personal-build .pb-kpis>div:nth-child(2){background:#ffead6;color:#78380e}
+#personal-build .pb-kpis>div:last-child{background:#cbf5e6;color:#084737}
+#personal-build .pb-kpis span{color:inherit}
+#personal-build .pb-body{padding:14px}
+#personal-build .pb-orders,#personal-build .pb-new{min-width:0;background:white;padding:16px;border:1px solid #dde0ee;border-radius:14px}
+#personal-build .pb-new{background:var(--pb-soft)}
+#personal-build .pb-list select{background:var(--pb-soft);color:var(--deep);border-color:transparent;border-radius:7px}
+#personal-build .pb-submit,#personal-build .pb-filters button{border-radius:8px}
+#personal-build .pb-submit{background:var(--tone);color:white}
+.pb-orders.prompted select:focus{outline:2px solid var(--tone);outline-offset:2px}
+.profile-details,.pb-explain,.compass-pick{background:#f2f3f8;color:#161724;border-radius:14px;padding:18px;margin-top:16px}
+.profile-details summary{cursor:pointer;font-weight:bold;color:var(--deep)}
+.profile-details .pb-intro{margin:18px 0 0}
+.pb-explain .pb-answer-grid button{border-radius:9px}
+#compass-result .compass-pick{background:var(--pb-card,#eaeaf6);border:0;border-top:5px solid var(--pop)}
+#compass-result .compass-pick:nth-child(2){background:#ddf6f0;border-color:#46dabc}
+#compass-restart{color:white;background:#22242d;border-color:#565869}
+@media(max-width:900px){
+ #build-motion-quiz .explain{min-height:2.8em}
+ #compass-q{font-size:22px}
+ #compass-options button{font-size:14px;line-height:1.25;padding:8px 10px}
+ #compass-question-area>p{font-size:13px;margin:4px 0 10px!important}
+ #build-motion-quiz{padding:11px}
+ #build-motion-quiz .segments{margin:5px 0 8px}
+ #motion-canvas-zone:has(#compass-result:not(.hidden)) .compass-form{padding:14px}
+}
+@media(max-width:600px){
+ #personal-build .pb-app-top{padding:12px}
+ #personal-build .pb-app-top .pb-mode{display:none}
+ #personal-build .pb-app-top button{font-size:12px}
+ #personal-build .pb-hero{padding:18px 15px}
+ #personal-build .pb-hero h5{font-size:24px}
+ .demo-guide{display:grid;gap:10px;padding:14px}
+ .demo-guide strong{font-size:14px}
+ #personal-build .demo-guide button{padding:10px;font-size:14px}
+ #personal-build .pb-kpis{gap:5px;padding:8px 7px 0}
+ #personal-build .pb-kpis>div{padding:9px 5px}
+ #personal-build .pb-kpis span{font-size:10px;min-height:2.7em}
+ #personal-build .pb-kpis b{font-size:16px}
+ #personal-build .pb-body{padding:8px}
+ #personal-build .pb-orders,#personal-build .pb-new{padding:10px}
+ #personal-build .pb-insight{grid-template-columns:1fr!important}
+ #personal-build .pb-filter-label input{max-width:100%}
+ .profile-details,.pb-explain{padding:13px}
+}
+#compass-options button:nth-child(1){min-height:var(--row1,57px)}
+#compass-options button:nth-child(2){min-height:var(--row2,57px)}
+#compass-options button:nth-child(3){min-height:var(--row3,57px)}
+#compass-options button:nth-child(4){min-height:var(--row4,57px)}
+#personal-build .pb-hero{background:linear-gradient(115deg,var(--deep) 2%,var(--tone) 76%,color-mix(in srgb,var(--pop) 70%,var(--tone)))}
+@media(max-width:600px){
+ #compass-q,.compass-form .measure-quiz h3{font:700 20px/1.12 QBody,Arial;letter-spacing:-.03em}
+ .compass-form .compass-options button,#compass-options button{grid-template-columns:28px 1fr;gap:7px;min-height:47px;font:700 14px/1.23 QBody,Arial;padding:7px 9px}
+ .compass-form .compass-options button b{width:28px;height:28px}
+ #compass-options{gap:7px}
+ #build-motion-quiz .unit{padding:5px 7px}
+ #build-motion-quiz .explain{margin:4px 0}
+ .compass-form{gap:10px}
+ #compass-q{display:flex;align-items:center}
+}
